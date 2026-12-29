@@ -1,0 +1,1277 @@
+{
+  "offers": [
+    8001,
+    8007,
+    8022
+  ],
+  "expectedPick": [
+    null,
+    8007,
+    8001,
+    8001
+  ],
+  "openingChecks": [
+    {
+      "query": {
+        "candidates": [
+          8003,
+          8008,
+          8010
+        ],
+        "bidOrder": 1,
+        "seen": [
+          8003,
+          8008,
+          8010
+        ],
+        "limit": 0,
+        "remaining": 0,
+        "usedSlots": [],
+        "available": [],
+        "timeLeftMs": 0,
+        "inventory": 0
+      },
+      "expected": [
+        null,
+        {
+          "id": 8008
+        },
+        {
+          "id": 8008
+        },
+        {
+          "id": 8008
+        }
+      ]
+    },
+    {
+      "query": {
+        "candidates": [
+          8014,
+          8017,
+          8028
+        ],
+        "bidOrder": 2,
+        "seen": [
+          8014,
+          8017,
+          8028
+        ],
+        "limit": 0,
+        "remaining": 0,
+        "usedSlots": [],
+        "available": [],
+        "timeLeftMs": 0,
+        "inventory": 0
+      },
+      "expected": [
+        null,
+        {
+          "id": 8017
+        },
+        {
+          "id": 8017
+        },
+        {
+          "id": 8017
+        }
+      ]
+    },
+    {
+      "query": {
+        "candidates": [
+          8001,
+          8016,
+          8032
+        ],
+        "bidOrder": 3,
+        "seen": [
+          8001,
+          8016,
+          8032
+        ],
+        "limit": 0,
+        "remaining": 0,
+        "usedSlots": [],
+        "available": [],
+        "timeLeftMs": 0,
+        "inventory": 0
+      },
+      "expected": [
+        null,
+        {
+          "id": 8016
+        },
+        {
+          "id": 8001
+        },
+        {
+          "id": 8016
+        }
+      ]
+    },
+    {
+      "query": {
+        "candidates": [
+          8043,
+          8002,
+          8009
+        ],
+        "bidOrder": 1,
+        "seen": [
+          8043,
+          8002,
+          8009
+        ],
+        "limit": 0,
+        "remaining": 0,
+        "usedSlots": [],
+        "available": [],
+        "timeLeftMs": 0,
+        "inventory": 0
+      },
+      "expected": [
+        null,
+        {
+          "id": 8043
+        },
+        {
+          "id": 8043
+        },
+        {
+          "id": 8043
+        }
+      ]
+    }
+  ],
+  "bidChecks": [
+    {
+      "query": {
+        "general": 8001,
+        "seat": 0,
+        "grabTimes": 0,
+        "later": false,
+        "hand": [
+          {
+            "id": 40300,
+            "rank": 3,
+            "suit": 4
+          },
+          {
+            "id": 10400,
+            "rank": 4,
+            "suit": 1
+          },
+          {
+            "id": 20400,
+            "rank": 4,
+            "suit": 2
+          },
+          {
+            "id": 20500,
+            "rank": 5,
+            "suit": 2
+          },
+          {
+            "id": 30600,
+            "rank": 6,
+            "suit": 3
+          },
+          {
+            "id": 40700,
+            "rank": 7,
+            "suit": 4
+          },
+          {
+            "id": 10800,
+            "rank": 8,
+            "suit": 1
+          },
+          {
+            "id": 20900,
+            "rank": 9,
+            "suit": 2
+          },
+          {
+            "id": 30900,
+            "rank": 9,
+            "suit": 3
+          },
+          {
+            "id": 31000,
+            "rank": 10,
+            "suit": 3
+          },
+          {
+            "id": 41100,
+            "rank": 11,
+            "suit": 4
+          },
+          {
+            "id": 11200,
+            "rank": 12,
+            "suit": 1
+          },
+          {
+            "id": 21300,
+            "rank": 13,
+            "suit": 2
+          },
+          {
+            "id": 31400,
+            "rank": 14,
+            "suit": 3
+          },
+          {
+            "id": 41400,
+            "rank": 14,
+            "suit": 4
+          },
+          {
+            "id": 41500,
+            "rank": 15,
+            "suit": 4
+          },
+          {
+            "id": 51600,
+            "rank": 16,
+            "suit": 5
+          }
+        ]
+      },
+      "expected": [
+        null,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "query": {
+        "general": 8007,
+        "seat": 2,
+        "grabTimes": 1,
+        "later": false,
+        "hand": [
+          {
+            "id": 40300,
+            "rank": 3,
+            "suit": 4
+          },
+          {
+            "id": 10300,
+            "rank": 3,
+            "suit": 1
+          },
+          {
+            "id": 10400,
+            "rank": 4,
+            "suit": 1
+          },
+          {
+            "id": 20400,
+            "rank": 4,
+            "suit": 2
+          },
+          {
+            "id": 20500,
+            "rank": 5,
+            "suit": 2
+          },
+          {
+            "id": 30500,
+            "rank": 5,
+            "suit": 3
+          },
+          {
+            "id": 30600,
+            "rank": 6,
+            "suit": 3
+          },
+          {
+            "id": 40700,
+            "rank": 7,
+            "suit": 4
+          },
+          {
+            "id": 10700,
+            "rank": 7,
+            "suit": 1
+          },
+          {
+            "id": 10800,
+            "rank": 8,
+            "suit": 1
+          },
+          {
+            "id": 20900,
+            "rank": 9,
+            "suit": 2
+          },
+          {
+            "id": 30900,
+            "rank": 9,
+            "suit": 3
+          },
+          {
+            "id": 31000,
+            "rank": 10,
+            "suit": 3
+          },
+          {
+            "id": 41100,
+            "rank": 11,
+            "suit": 4
+          },
+          {
+            "id": 11100,
+            "rank": 11,
+            "suit": 1
+          },
+          {
+            "id": 11200,
+            "rank": 12,
+            "suit": 1
+          },
+          {
+            "id": 21300,
+            "rank": 13,
+            "suit": 2
+          }
+        ]
+      },
+      "expected": [
+        null,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "query": {
+        "general": 8003,
+        "seat": 1,
+        "grabTimes": 2,
+        "later": true,
+        "hand": [
+          {
+            "id": 40300,
+            "rank": 3,
+            "suit": 4
+          },
+          {
+            "id": 10400,
+            "rank": 4,
+            "suit": 1
+          },
+          {
+            "id": 20500,
+            "rank": 5,
+            "suit": 2
+          },
+          {
+            "id": 30600,
+            "rank": 6,
+            "suit": 3
+          },
+          {
+            "id": 40700,
+            "rank": 7,
+            "suit": 4
+          },
+          {
+            "id": 10800,
+            "rank": 8,
+            "suit": 1
+          },
+          {
+            "id": 20900,
+            "rank": 9,
+            "suit": 2
+          },
+          {
+            "id": 31000,
+            "rank": 10,
+            "suit": 3
+          },
+          {
+            "id": 11200,
+            "rank": 12,
+            "suit": 1
+          },
+          {
+            "id": 21300,
+            "rank": 13,
+            "suit": 2
+          },
+          {
+            "id": 31300,
+            "rank": 13,
+            "suit": 3
+          },
+          {
+            "id": 41300,
+            "rank": 13,
+            "suit": 4
+          },
+          {
+            "id": 11300,
+            "rank": 13,
+            "suit": 1
+          },
+          {
+            "id": 31400,
+            "rank": 14,
+            "suit": 3
+          },
+          {
+            "id": 41500,
+            "rank": 15,
+            "suit": 4
+          },
+          {
+            "id": 51600,
+            "rank": 16,
+            "suit": 5
+          },
+          {
+            "id": 51700,
+            "rank": 17,
+            "suit": 5
+          }
+        ]
+      },
+      "expected": [
+        null,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "playChecks": [
+    {
+      "query": {
+        "baseRate": 1,
+        "rate": 1,
+        "seat": 0,
+        "landlord": 0,
+        "next": 1,
+        "counts": [
+          6,
+          4,
+          4
+        ],
+        "remaining": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "heroes": [
+          2,
+          6,
+          14
+        ],
+        "hand": [
+          {
+            "id": 20500,
+            "rank": 5,
+            "suit": 2
+          },
+          {
+            "id": 30500,
+            "rank": 5,
+            "suit": 3
+          },
+          {
+            "id": 40700,
+            "rank": 7,
+            "suit": 4
+          },
+          {
+            "id": 10700,
+            "rank": 7,
+            "suit": 1
+          },
+          {
+            "id": 41100,
+            "rank": 11,
+            "suit": 4
+          },
+          {
+            "id": 11100,
+            "rank": 11,
+            "suit": 1
+          }
+        ],
+        "previous": null,
+        "previousSeat": null,
+        "canPass": false,
+        "allowedSkills": [],
+        "history": [],
+        "turn": 30,
+        "round": 6
+      },
+      "expected": [
+        null,
+        [
+          0,
+          2,
+          7,
+          [
+            10700,
+            40700
+          ],
+          0
+        ],
+        [
+          0,
+          2,
+          7,
+          [
+            10700,
+            40700
+          ],
+          0
+        ],
+        [
+          0,
+          2,
+          7,
+          [
+            10700,
+            40700
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "query": {
+        "baseRate": 1,
+        "rate": 1,
+        "seat": 1,
+        "landlord": 0,
+        "next": 2,
+        "counts": [
+          4,
+          6,
+          5
+        ],
+        "remaining": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "heroes": [
+          2,
+          6,
+          14
+        ],
+        "hand": [
+          {
+            "id": 20500,
+            "rank": 5,
+            "suit": 2
+          },
+          {
+            "id": 10800,
+            "rank": 8,
+            "suit": 1
+          },
+          {
+            "id": 31000,
+            "rank": 10,
+            "suit": 3
+          },
+          {
+            "id": 41100,
+            "rank": 11,
+            "suit": 4
+          },
+          {
+            "id": 31400,
+            "rank": 14,
+            "suit": 3
+          },
+          {
+            "id": 41500,
+            "rank": 15,
+            "suit": 4
+          }
+        ],
+        "previous": {
+          "type": 1,
+          "rank": 7,
+          "score": 7,
+          "size": 1
+        },
+        "previousSeat": 0,
+        "canPass": true,
+        "allowedSkills": [],
+        "history": [
+          {
+            "seat": 0,
+            "type": 1,
+            "rank": 7,
+            "size": 1,
+            "ranks": [
+              7
+            ]
+          }
+        ],
+        "turn": 31,
+        "round": 6
+      },
+      "expected": [
+        null,
+        [
+          0,
+          1,
+          8,
+          [
+            10800
+          ],
+          0
+        ],
+        [
+          0,
+          1,
+          8,
+          [
+            10800
+          ],
+          0
+        ],
+        [
+          0,
+          1,
+          8,
+          [
+            10800
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "query": {
+        "baseRate": 1,
+        "rate": 1,
+        "seat": 2,
+        "landlord": 1,
+        "next": 0,
+        "counts": [
+          4,
+          4,
+          6
+        ],
+        "remaining": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "heroes": [
+          2,
+          6,
+          14
+        ],
+        "hand": [
+          {
+            "id": 30600,
+            "rank": 6,
+            "suit": 3
+          },
+          {
+            "id": 40600,
+            "rank": 6,
+            "suit": 4
+          },
+          {
+            "id": 20900,
+            "rank": 9,
+            "suit": 2
+          },
+          {
+            "id": 41100,
+            "rank": 11,
+            "suit": 4
+          },
+          {
+            "id": 11100,
+            "rank": 11,
+            "suit": 1
+          },
+          {
+            "id": 31400,
+            "rank": 14,
+            "suit": 3
+          }
+        ],
+        "previous": {
+          "type": 2,
+          "rank": 5,
+          "score": 5,
+          "size": 2
+        },
+        "previousSeat": 1,
+        "canPass": true,
+        "allowedSkills": [],
+        "history": [
+          {
+            "seat": 1,
+            "type": 2,
+            "rank": 5,
+            "size": 2,
+            "ranks": [
+              5,
+              5
+            ]
+          }
+        ],
+        "turn": 32,
+        "round": 6
+      },
+      "expected": [
+        null,
+        [
+          0,
+          2,
+          6,
+          [
+            30600,
+            40600
+          ],
+          0
+        ],
+        [
+          0,
+          2,
+          6,
+          [
+            30600,
+            40600
+          ],
+          0
+        ],
+        [
+          0,
+          2,
+          6,
+          [
+            30600,
+            40600
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "query": {
+        "baseRate": 1,
+        "rate": 1,
+        "seat": 0,
+        "landlord": 1,
+        "next": 1,
+        "counts": [
+          5,
+          3,
+          3
+        ],
+        "remaining": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "heroes": [
+          2,
+          6,
+          14
+        ],
+        "hand": [
+          {
+            "id": 20500,
+            "rank": 5,
+            "suit": 2
+          },
+          {
+            "id": 30600,
+            "rank": 6,
+            "suit": 3
+          },
+          {
+            "id": 40700,
+            "rank": 7,
+            "suit": 4
+          },
+          {
+            "id": 10800,
+            "rank": 8,
+            "suit": 1
+          },
+          {
+            "id": 20900,
+            "rank": 9,
+            "suit": 2
+          }
+        ],
+        "previous": null,
+        "previousSeat": null,
+        "canPass": false,
+        "allowedSkills": [],
+        "history": [],
+        "turn": 30,
+        "round": 6
+      },
+      "expected": [
+        null,
+        [
+          0,
+          1005,
+          9,
+          [
+            20900,
+            10800,
+            40700,
+            30600,
+            20500
+          ],
+          0
+        ],
+        [
+          0,
+          1005,
+          9,
+          [
+            20900,
+            10800,
+            40700,
+            30600,
+            20500
+          ],
+          0
+        ],
+        [
+          0,
+          1005,
+          9,
+          [
+            20900,
+            10800,
+            40700,
+            30600,
+            20500
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "query": {
+        "baseRate": 1,
+        "rate": 1,
+        "seat": 1,
+        "landlord": 1,
+        "next": 2,
+        "counts": [
+          3,
+          4,
+          3
+        ],
+        "remaining": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "heroes": [
+          2,
+          6,
+          14
+        ],
+        "hand": [
+          {
+            "id": 40300,
+            "rank": 3,
+            "suit": 4
+          },
+          {
+            "id": 30600,
+            "rank": 6,
+            "suit": 3
+          },
+          {
+            "id": 31000,
+            "rank": 10,
+            "suit": 3
+          },
+          {
+            "id": 11200,
+            "rank": 12,
+            "suit": 1
+          }
+        ],
+        "previous": {
+          "type": 1,
+          "rank": 17,
+          "score": 17,
+          "size": 1
+        },
+        "previousSeat": 0,
+        "canPass": true,
+        "allowedSkills": [],
+        "history": [
+          {
+            "seat": 0,
+            "type": 1,
+            "rank": 17,
+            "size": 1,
+            "ranks": [
+              17
+            ]
+          }
+        ],
+        "turn": 31,
+        "round": 6
+      },
+      "expected": [
+        null,
+        [
+          0,
+          0,
+          0,
+          [],
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          [],
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          [],
+          0
+        ]
+      ]
+    },
+    {
+      "query": {
+        "baseRate": 1,
+        "rate": 1,
+        "seat": 2,
+        "landlord": 2,
+        "next": 0,
+        "counts": [
+          2,
+          3,
+          2
+        ],
+        "remaining": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "heroes": [
+          2,
+          6,
+          14
+        ],
+        "hand": [
+          {
+            "id": 51600,
+            "rank": 16,
+            "suit": 5
+          },
+          {
+            "id": 51700,
+            "rank": 17,
+            "suit": 5
+          }
+        ],
+        "previous": {
+          "type": 2,
+          "rank": 13,
+          "score": 13,
+          "size": 2
+        },
+        "previousSeat": 1,
+        "canPass": true,
+        "allowedSkills": [],
+        "history": [
+          {
+            "seat": 1,
+            "type": 2,
+            "rank": 13,
+            "size": 2,
+            "ranks": [
+              13,
+              13
+            ]
+          }
+        ],
+        "turn": 32,
+        "round": 6
+      },
+      "expected": [
+        null,
+        [
+          0,
+          9999,
+          17,
+          [
+            51700,
+            51600
+          ],
+          0
+        ],
+        [
+          0,
+          9999,
+          17,
+          [
+            51700,
+            51600
+          ],
+          0
+        ],
+        [
+          0,
+          9999,
+          17,
+          [
+            51700,
+            51600
+          ],
+          0
+        ]
+      ]
+    },
+    {
+      "query": {
+        "baseRate": 1,
+        "rate": 1,
+        "seat": 0,
+        "landlord": 2,
+        "next": 1,
+        "counts": [
+          6,
+          3,
+          4
+        ],
+        "remaining": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "heroes": [
+          2,
+          6,
+          14
+        ],
+        "hand": [
+          {
+            "id": 20500,
+            "rank": 5,
+            "suit": 2
+          },
+          {
+            "id": 30500,
+            "rank": 5,
+            "suit": 3
+          },
+          {
+            "id": 40500,
+            "rank": 5,
+            "suit": 4
+          },
+          {
+            "id": 10500,
+            "rank": 5,
+            "suit": 1
+          },
+          {
+            "id": 41100,
+            "rank": 11,
+            "suit": 4
+          },
+          {
+            "id": 31400,
+            "rank": 14,
+            "suit": 3
+          }
+        ],
+        "previous": {
+          "type": 2,
+          "rank": 9,
+          "score": 9,
+          "size": 2
+        },
+        "previousSeat": 2,
+        "canPass": true,
+        "allowedSkills": [],
+        "history": [
+          {
+            "seat": 2,
+            "type": 2,
+            "rank": 9,
+            "size": 2,
+            "ranks": [
+              9,
+              9
+            ]
+          }
+        ],
+        "turn": 30,
+        "round": 6
+      },
+      "expected": [
+        null,
+        [
+          0,
+          9000,
+          5,
+          [
+            10500,
+            20500,
+            30500,
+            40500
+          ],
+          0
+        ],
+        [
+          0,
+          9000,
+          5,
+          [
+            10500,
+            20500,
+            30500,
+            40500
+          ],
+          0
+        ],
+        [
+          0,
+          9000,
+          5,
+          [
+            10500,
+            20500,
+            30500,
+            40500
+          ],
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "api": 1,
+  "modelVersion": "v4.5",
+  "models": {
+    "A": "xs4-875cd6b91dafee23",
+    "B": "xs4-f5c8122a3d27280e",
+    "C": "xs4-5d0ce7f8b665e8ea"
+  },
+  "opening": 1,
+  "top": {
+    "A": [
+      [
+        8047,
+        8013,
+        8008
+      ],
+      [
+        8013,
+        8047,
+        8008
+      ],
+      [
+        8047,
+        8013,
+        8008
+      ]
+    ],
+    "B": [
+      [
+        8047,
+        8013,
+        8008
+      ],
+      [
+        8047,
+        8013,
+        8008
+      ],
+      [
+        8047,
+        8013,
+        8008
+      ]
+    ],
+    "C": [
+      [
+        8047,
+        8013,
+        8008
+      ],
+      [
+        8047,
+        8013,
+        8008
+      ],
+      [
+        8047,
+        8013,
+        8008
+      ]
+    ]
+  },
+  "version": "XS4.5-20261226-r1",
+  "files": {
+    "actor.json": "28b63fb55fed5c27adbf8afd571c5c0c529ad2c1ff7a7d5b19a4a0a0b3582f7f",
+    "adapter.mjs": "c0fc2a60b4b158c8c21fdc2f0ebda10775952815888b6f31064557b80a82f112",
+    "bid.json": "3176a8234b40cb7f892ff76f52b407b13d690b118929452664b82ce51760d21a",
+    "close.mjs": "e0a1db6f035522f2a97b05b33817060d8b9731399a5defc62d0328746a756a35",
+    "examples.json": "5ef0ac36b8e9f819c7a17ad00e4280697a7d1a21a5cacd314496c4aac358470f",
+    "finish43.mjs": "0e4614af824da3b9b5cf53d43f6e1fe8fbf96a25990ab688b1b41e702422b5ce",
+    "guard.mjs": "9e7d66a3e16e957150ef903129ef8a598f340e54ee0a706fa276063ebef154b5",
+    "inventory.mjs": "98f06778c913d5eb2d9b2ff74dde34174a76463851b9e445d099783687f0f6d6",
+    "models/belief/policy.json": "4c1387ba98cd07fbedd6b73a7e619a610f1c0179837a64eef7dfcbf6dce216ac",
+    "models/opening/policy.json": "3bbe6e82a3781c5f0f2da99d62a60479889acd976af9efbfcb82eb871a4b6b6b",
+    "opening-preview.json": "ba8b19305d49dc4c0765e5d19c7d15658d529745da8ee9656d0bda8a760569e8",
+    "package.json": "a3e820bf1715afda0b535dd848a22362dbdc28296fbbbe6ffd6b7712d06194b6",
+    "play.json": "ad92ea2fe65d85db580e8699039a4d7ae34028cc5480ed7f2ed35fabf5c38889",
+    "rev/features.mjs": "56bc74f4db2b31b875e58d8714ca979d3ff801ebfb7a1ba5d5e9acf6cb40e8f7",
+    "rev/index.mjs": "5b92245d46d84563d5f666a76e8ec09c6d09472a15e9c2d93790be202d00ba82",
+    "rev/model-moves.js": "4d5fd50ef521d68884a6dcfa39c42856da6361d385fa26d9de552376c1354b23",
+    "rev/model-skills.js": "71e3e7457c8ba13f75747ab3ed94f358e5eeb58195b81eb6a4a0cc9940764400",
+    "rev/play.mjs": "9269833c7e6a17171a2d9a719ad59a4cf44d9cbae210e3309e67b28c020d8122",
+    "rev/skills.mjs": "5906c878ae2eaec37ecdabeeec9a14f6b93fc6fe539c104c2dd74a97dfa03792",
+    "rev/weights.mjs": "ba6631feb3f9868e07f1c47b2eb58dc91f58e309d0c4a4d0762b8d6e5f8df694",
+    "rules.json": "a714fcef2a52a64e02763fa0adf1ef0b82414bd7c326f375214a646951b9ae30",
+    "src/adapt.js": "5951895bef8e0f861915d424c82e305a33732e388f515e5a9606629a1e61aaf7",
+    "src/auction.js": "ec4784c0321e4e26e32ba119cb4018f2de8f18ce46c385b7312d7574e41ed7b3",
+    "src/belief.js": "ab73ff015460aa5728aa9ebc85654aac6f1fb93bf3692ced0f571911d43c9ca5",
+    "src/bid-features.js": "3c0496e12818f82be6df41217192e5c610905bc2b043e96c9ef8d28269d39b49",
+    "src/field.js": "a0e915b4891b2794e85628400788cf205e8786eb8ea124795140155155deeac4",
+    "src/finish.js": "28a899c010f03fae9596e4eb1738cedc1c4fbd7a70ff1e683ae89a76080ee540",
+    "src/generals.js": "7722092c786cda8d4d300359883291d656cfb0afcc8063afccd0c0b72f91615a",
+    "src/input.js": "41e8c6ffaa938e311ee073cf92ac96f388db06332d8a2399b577cb81dc9a031c",
+    "src/json.js": "98755513576a4bed777042df75b6b8bd2de918fe62e947992e1f14967e5aca15",
+    "src/mat-code.js": "bff95942acae5da1d1697f83a58dd2218ff439f088cd64c9d4d30059bb0286f4",
+    "src/math.js": "9f114be90266991fc3c53e1b0f034a04a0b85641a1d4f5e9ae01a9ed200e9a8e",
+    "src/matrix.js": "b6c635acae3d262ebd3f8a7ff497aaa51f4517cfc6916ba85ec56aa8d8b4437e",
+    "src/mix.js": "88a54229d9ae7a451f7ba20a9fc107d5766866cb621897ab2006e6d15bb56cb9",
+    "src/moves.js": "34740a30cb3b296c31292b74d40bcde1e2faed317f6be450c19545f524037c24",
+    "src/network.js": "9bcde008ec3381c3c9204e9dfca16a8934b19225b34ad84e19560ceb49ead04d",
+    "src/observable.js": "ae464302fc53d593500d490ed065f975aa7868dba0f3988eed26ce1f5e9503c8",
+    "src/observation.js": "1e4ad2a3e617cbdbcdb2bf59ddd7a3302ccefd714a0354514125f93bd25566d2",
+    "src/odds.js": "fa3b5eb0fdb04f2abf55a2b70ecd75ce9cd65eac08441a79a084172fc6110788",
+    "src/opencall.js": "cf3c0af095d4541761cb1d6111ac40a9c3c473d12469886d615a927d24eb3be2",
+    "src/opportunities.js": "a699214a9d9719208f3678e3e6a99b1a224a8b72b3f9df1e8ba9b9489b56c94b",
+    "src/plan.js": "c177eac7f7819f701b4a75502ff36f39e22a5f03f42eaa5fa9a0812005aecc01",
+    "src/policy.js": "f63c167534c780f5ca23dc02956a6710874c3149eee73fe08e3e995683af46b8",
+    "src/position.js": "d56d2bcaddf41d1a5da581164ea7249fe9f4e92854b0fb1988cadff094ed8a35",
+    "src/position5.js": "a727285790290a86b9a165dccbc8ce034b9ccc2889241293d6bb7834285c9685",
+    "src/posterior.js": "f69ed7dff1cab7ea8714a8d30458bc1eaafbfbba1bf37f73f03509ed36cb5d03",
+    "src/relations.js": "2d024cae90077141fe006beaff5df2ca65b2b3479dcbaeb3ecac12016c6b0c4c",
+    "src/role5.js": "6731197d4f4ed09f220bafa777cb9cfc850b1c66952c62b015df759c5dc7c57f",
+    "src/search.js": "05f52d4d22038ae80366bfaa32594a7c8f7ede1a70b65fc9aefa435ba96106c4",
+    "src/sight.js": "cbebe13ad934a1b9b75988fd761ac4297e394f401b89cc3f0c792ec969d2cfff",
+    "src/slot.js": "39041942b18b047f487faef87a8890c82f21cc9dc61dd000996da1180b44671d",
+    "src/special.js": "5dd3cd274dcddacb47a26b8c6e67c9771677bc434ce42c3b6bbb524652db7826",
+    "src/strategy.js": "30530aa6d279f44bd735afd4299453970000794af554c5c37171674a9b9d4c0c",
+    "src/student5.js": "1d112514a911701a96fe6fd3887634c0111d473c90b28b1d59a4c90567f14089",
+    "src/tactics.js": "172873faeb0504fc82df40d44a6094ef61db1dc3e1839cc3298154cab6bc7d43",
+    "src/think.js": "3393af5bedaa0a25354ff2eab04edba28c4f12099a35123926ab66bcf9dfd079",
+    "src/value.js": "95c81fbbcfd593c03a24ec35cd6db4c9261fa692576a9654fec23ebf02553045",
+    "students.json": "3ae3993aa3835e29e87b3d312e580108fd097b6488091dc407ad2181dd90c516",
+    "tight.mjs": "76bf4c7013ff3697d6c63772e6332a0eb4f57fb90cd52f6c396ae550dac9b7bc",
+    "tuned.json": "136d61e413e27a4543b5a7df201b0dc353489129b91304291ae9b238cfda0ef1"
+  }
+}
